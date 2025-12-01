@@ -1,7 +1,7 @@
 import { SVGProps } from 'react';
 
 const Icon = (props: SVGProps<SVGSVGElement>) => (
-  <a href={`https://marco.dreamsportslabs.com`} target="_blank">
+  <a href={`https://marco.dreamhorizon.org`} target="_blank">
     <svg
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 112 92"

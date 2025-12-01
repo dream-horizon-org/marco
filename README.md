@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![mit licence](https://img.shields.io/dub/l/vibe-d.svg?style=for-the-badge)](https://github.com/ds-horizon/marco/blob/main/LICENSE)
+[![mit licence](https://img.shields.io/dub/l/vibe-d.svg?style=for-the-badge)](https://github.com/dream-horizon-org/marco/blob/main/LICENSE)
 [![npm version](https://img.shields.io/npm/v/@d11/marco?style=for-the-badge)](https://www.npmjs.org/package/@d11/marco)
 [![npm downloads](https://img.shields.io/npm/dt/@d11/marco.svg?style=for-the-badge)](https://www.npmjs.org/package/@d11/marco)
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/ds-horizon/marco)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/dream-horizon-org/marco)
 
 </div>
 
@@ -14,12 +14,12 @@ A powerful React Native library to track and log performance metrics for screens
 
 ## Documentation
 
-All information about marco is available on our [website](https://marco.dreamsportslabs.com/).
+All information about marco is available on our [website](https://marco.dreamhorizon.org/).
 
-- [Installation](https://marco.dreamsportslabs.com/project/quick-start/)
-- [Guides](https://marco.dreamsportslabs.com/guides/app-startup/)
-- [API References](https://marco.dreamsportslabs.com/api/methods/)
-- [Internal Architecture](https://marco.dreamsportslabs.com/architecture/draw-time-tracking/)
+- [Installation](https://marco.dreamhorizon.org/project/quick-start/)
+- [Guides](https://marco.dreamhorizon.org/guides/app-startup/)
+- [API References](https://marco.dreamhorizon.org/api/methods/)
+- [Internal Architecture](https://marco.dreamhorizon.org/architecture/draw-time-tracking/)
 
 ## Roadmap
 
@@ -38,13 +38,13 @@ All information about marco is available on our [website](https://marco.dreamspo
 
 ## Community Discord
 
-Join the [DreamSportsLabs Community](https://discord.com/channels/1317172052179943504/1317172052179943507) to chat about marco or other DreamSportsLabs libraries.
+Join the [Dream Horizon Community](https://discord.com/channels/1317172052179943504/1317172052179943507) to chat about marco or other Dream Horizon libraries.
 
-## Created by DreamSportsLabs
+## Created by Dream Horizon
 
 <img src="media/logo.png" width="40" alt="Marco banner" />
 
-DreamSportsLabs is committed to building open-source tools that empower developers and businesses. Learn more about us at our website.
+Dream Horizon is committed to building open-source tools that empower developers and businesses. Learn more about us at our website.
 
 ## 🙌 Contributions
 

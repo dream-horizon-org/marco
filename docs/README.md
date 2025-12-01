@@ -138,8 +138,8 @@ Use relative links for internal documentation:
 
 The site is configured to deploy to:
 
-- **Production URL**: https://marco.dreamsportslabs.com
-- **Repository**: https://github.com/ds-horizon/marco
+- **Production URL**: https://marco.dreamhorizon.org
+- **Repository**: https://github.com/dream-horizon-org/marco
 
 For deployment instructions, see the Docusaurus [deployment documentation](https://docusaurus.io/docs/deployment).
 
