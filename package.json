@@ -45,14 +45,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ds-horizon/marco.git"
+    "url": "git+https://github.com/dream-horizon-org/marco.git"
   },
-  "author": "Dream Sports Labs <dreamsportslabs@dream11.com> (https://github.com/ds-horizon)",
+  "author": "Dream Horizon <contact@dreamhorizon.org> (https://github.com/dream-horizon-org)",
   "license": "(MIT AND Apache-2.0)",
   "bugs": {
-    "url": "https://github.com/ds-horizon/marco/issues"
+    "url": "https://github.com/dream-horizon-org/marco/issues"
   },
-  "homepage": "https://marco.dreamsportslabs.com",
+  "homepage": "https://marco.dreamhorizon.org",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

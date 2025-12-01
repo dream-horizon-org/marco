@@ -45,7 +45,7 @@ function HomepageHeader() {
           </Link>
           <Link
             className="button-secondary"
-            to="https://github.com/ds-horizon/marco"
+            to="https://github.com/dream-horizon-org/marco"
           >
             <svg
               width="20"

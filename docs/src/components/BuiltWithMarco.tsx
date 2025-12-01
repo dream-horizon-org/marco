@@ -22,7 +22,7 @@ const showcaseItems: ShowcaseItem[] = [
   },
   {
     title: 'React Navigation Benchmark',
-    url: 'https://ds-horizon.github.io/react-navigation-benchmark/',
+    url: 'https://dream-horizon-org.github.io/react-navigation-benchmark/',
     description:
       'A specialized benchmarking tool focused on measuring and optimizing React Navigation performance in React Native applications.',
     features: [
@@ -33,7 +33,7 @@ const showcaseItems: ShowcaseItem[] = [
   },
   {
     title: 'React Native Tabs Benchmark',
-    url: 'https://ds-horizon.github.io/rn-tabs-benchmarks/',
+    url: 'https://dream-horizon-org.github.io/rn-tabs-benchmarks/',
     description:
       'Performance benchmarking for different tab implementations in React Native, helping developers choose the best tab solution for their apps.',
     features: [
@@ -44,7 +44,7 @@ const showcaseItems: ShowcaseItem[] = [
   },
   {
     title: 'Gorhom Bottom Sheet Benchmark',
-    url: 'https://ds-horizon.github.io/GorhomBottomSheetBenchmark/',
+    url: 'https://dream-horizon-org.github.io/GorhomBottomSheetBenchmark/',
     description:
       'Benchmarking tool for evaluating the performance of @gorhom/bottom-sheet, a popular React Native bottom sheet component.',
     features: [
@@ -120,7 +120,7 @@ export default function BuiltWithMarco(): JSX.Element {
           <div className="cta-buttons">
             <Link
               className="button-secondary"
-              to="https://github.com/ds-horizon/marco"
+              to="https://github.com/dream-horizon-org/marco"
             >
               Share on GitHub
             </Link>

@@ -15,13 +15,13 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://marco.dreamsportslabs.com',
+  url: 'https://marco.dreamhorizon.org',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
   // GitHub pages deployment config.
-  organizationName: 'ds-horizon',
+  organizationName: 'dream-horizon-org',
   projectName: 'marco',
 
   onBrokenLinks: 'throw',
@@ -40,7 +40,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/ds-horizon/marco/tree/main/docs/docs/',
+          editUrl: 'https://github.com/dream-horizon-org/marco/tree/main/docs/docs/',
           routeBasePath: '/',
         },
         blog: false,
@@ -92,7 +92,7 @@ const config: Config = {
           label: 'Docs',
         },
         {
-          href: 'https://github.com/ds-horizon/marco',
+          href: 'https://github.com/dream-horizon-org/marco',
           label: 'GitHub',
           position: 'right',
         },
@@ -128,7 +128,7 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/ds-horizon/marco',
+              href: 'https://github.com/dream-horizon-org/marco',
             },
           ],
         },
@@ -150,7 +150,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Dream Sports Labs. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Dream Horizon. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
